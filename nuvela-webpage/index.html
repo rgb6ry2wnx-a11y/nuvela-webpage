@@ -465,16 +465,16 @@
   </div>
 
   <!-- =================== NAVBAR =================== -->
-  <header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-pearl transition-all">
+  <header id="navbar" class="sticky top-0 z-50 bg-[#F7F3EE] backdrop-blur-md border-b border-pearl transition-all">
     <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
       <!-- Logo -->
-      <a href="#home" data-page="home" class="flex items-center group">
-        <img src="images/nuvela-logo.png" alt="Nuvela · Italian Design" class="h-12 md:h-14 w-auto" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <div class="flex-col items-start" style="display:none;">
-          <span class="wordmark text-ink text-xl md:text-2xl">NUVELA</span>
-          <span class="wordmark-sub mt-0.5">Italian Design</span>
-        </div>
-      </a>
+      <a href="#home" data-page="home" class="flex items-center">
+    <img 
+        src="images/logo.png" 
+        alt="Nuvela Logo" 
+        class="h-20 md:h-24 w-auto"
+    />
+</a>
 
       <!-- Desktop nav -->
       <nav class="hidden lg:flex items-center gap-9">
@@ -544,7 +544,7 @@
     <!-- HERO -->
     <section class="relative h-[92vh] min-h-[640px] overflow-hidden">
       <div class="absolute inset-0">
-        <img class="kenburns w-full h-full object-cover" src="images/hero-mattress.jpg" alt="Colchón Nuvela en habitación de lujo" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=2000&q=85';"/>
+        <img class="kenburns w-full h-full object-cover" src="images/hero-mattress.png" alt="Colchón Nuvela" />
         <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/45 to-black/20"></div>
       </div>
       <div class="relative z-10 max-w-7xl mx-auto px-6 h-full flex flex-col justify-center">
@@ -613,7 +613,7 @@
 
         <div class="reveal reveal-delay-2 order-1 lg:order-2 relative">
           <div class="aspect-[4/5] overflow-hidden bg-cream">
-            <img class="w-full h-full object-cover" src="images/colchon-display.jpg" alt="Colchón Nuvela" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=85';"/>
+            <img class="w-full h-full object-cover" src="images/colchon.png" alt="Colchón Nuvela" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=1200&q=85';"/>
           </div>
           <!-- Floating badge -->
           <div class="absolute -bottom-8 -left-8 bg-white shadow-xl p-6 max-w-[220px] hidden md:block">
@@ -872,20 +872,20 @@
         <!-- Gallery -->
         <div class="reveal">
           <div class="aspect-square overflow-hidden bg-white">
-            <img id="product-main-img" class="w-full h-full object-cover transition-opacity duration-500" src="images/colchon-display.jpg" alt="Colchón Nuvela" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&q=85';"/>
+            <img id="product-main-img" class="w-full h-full object-cover transition-opacity duration-500" src="images/colchon.png" alt="Colchón Nuvela" />
           </div>
           <div class="grid grid-cols-4 gap-3 mt-3">
-            <button class="thumb aspect-square overflow-hidden border border-gold" data-src="images/colchon-display.jpg">
-              <img class="w-full h-full object-cover" src="images/colchon-display.jpg" alt="" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=300&q=70';"/>
+            <button class="thumb aspect-square overflow-hidden border border-gold" data-src="images/colchon.png">
+              <img class="w-full h-full object-cover" src="images/colchon.png" alt=""/>
             </button>
-            <button class="thumb aspect-square overflow-hidden border border-pearl" data-src="images/hero-mattress.jpg">
-              <img class="w-full h-full object-cover" src="images/hero-mattress.jpg" alt="" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=300&q=70';"/>
+            <button class="thumb aspect-square overflow-hidden border border-pearl" data-src="images/ondas.png">
+              <img class="w-full h-full object-cover" src="images/ondas.png" alt=""/>
             </button>
-            <button class="thumb aspect-square overflow-hidden border border-pearl" data-src="images/tech-layers.jpg">
-              <img class="w-full h-full object-cover" src="images/tech-layers.jpg" alt="" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1540518614846-7eded433c457?w=300&q=70';"/>
+            <button class="thumb aspect-square overflow-hidden border border-pearl" data-src="images/hero-mattress.png">
+              <img class="w-full h-full object-cover" src="images/hero-mattress.png" alt=""/>
             </button>
-            <button class="thumb aspect-square overflow-hidden border border-pearl" data-src="images/texture-fabric.jpg">
-              <img class="w-full h-full object-cover" src="images/texture-fabric.jpg" alt="" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1594040226829-7f251ab46d80?w=300&q=70';"/>
+            <button class="thumb aspect-square overflow-hidden border border-pearl" data-src="images/base.png">
+              <img class="w-full h-full object-cover" src="images/base.png" alt=""/>
             </button>
           </div>
         </div>
@@ -996,7 +996,7 @@
   <!-- ====================================================== -->
   <main id="page-tecnologia" class="page">
     <section class="relative h-[60vh] min-h-[460px] overflow-hidden">
-      <img class="absolute inset-0 w-full h-full object-cover kenburns" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=2000&q=85" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'absolute inset-0 w-full h-full img-fallback'}));"/>
+      <img class="absolute inset-0 w-full h-full object-cover kenburns" src="images/elasticidad.png"/>
       <div class="absolute inset-0 bg-black/60"></div>
       <div class="relative z-10 max-w-7xl mx-auto px-6 h-full flex flex-col justify-center">
         <p class="eyebrow text-gold-light reveal" data-en="Technology" data-es="Tecnología">Tecnología</p>
@@ -1280,7 +1280,7 @@
           <p class="text-graphite mt-6 leading-relaxed" data-en="Each Nuvela mattress arrives in protective premium packaging — free of unnecessary plastics, designed to safeguard the product, and elegant enough to feel like an unboxing." data-es="Cada colchón Nuvela llega en un empaque premium protector — sin plásticos innecesarios, diseñado para resguardar el producto, y elegante como un unboxing.">Cada colchón Nuvela llega en un empaque premium protector — sin plásticos innecesarios, diseñado para resguardar el producto, y elegante como un unboxing.</p>
         </div>
         <div class="aspect-[4/3] overflow-hidden bg-white reveal reveal-delay-1">
-          <img class="w-full h-full object-cover" src="images/pillows-linens.jpg" alt="Detalle Nuvela" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1540518614846-7eded433c457?w=900&q=85';"/>
+          <img class="w-full h-full object-cover" src="images/cajas.png" alt="Detalle Nuvela"/>
         </div>
       </div>
     </section>
@@ -1523,7 +1523,7 @@
   <footer class="bg-ink text-white pt-20 pb-10">
     <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-4 gap-12">
       <div>
-        <img src="images/nuvela-logo.png" alt="Nuvela · Italian Design" class="h-16 w-auto brightness-0 invert" style="filter: brightness(0) invert(1);" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <img src="images/logo.png" alt="Nuvela · Italian Design" class="h-28 w-auto" /> 
         <div style="display:none;">
           <span class="wordmark text-2xl">NUVELA</span>
           <span class="block wordmark-sub mt-1 !text-gold-light">Italian Design</span>
